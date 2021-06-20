@@ -1,1 +1,0 @@
-If you want to view the web site, you can go here -> https://abyss-media.web.app/

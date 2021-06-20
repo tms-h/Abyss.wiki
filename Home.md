@@ -1,1 +1,1 @@
-Welcome to the Abyss wiki!
+https://abyss-media.web.app/
